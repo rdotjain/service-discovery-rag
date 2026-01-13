@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Environment
+.venv
+
+# VS Code
+.vscode/
+*.code-workspace
+
+
+# Project-specific
+# Data files (models, vector storage)
+data/models/*
+data/qdrant_storage/
+data/specs/*
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# OS-specific
+.DS_Store
+.DS_Store?
+
+# Docker
+.dockerignore
