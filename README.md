@@ -28,7 +28,7 @@ Service Discovery RAG uses a RAG (Retrieval Augmented Generation) pipeline:
 
 - Python 3.9+
 - Docker and Docker Compose (for Qdrant)
-- Local LLM server (Ollama or llama.cpp)
+- Local LLM server (llama.cpp)
 
 ### Setup
 
@@ -63,16 +63,6 @@ Service Discovery RAG uses a RAG (Retrieval Augmented Generation) pipeline:
    ```
 
 6. **Set up LLM server**
-   
-   **Option A: Using Ollama**
-   ```bash
-   # Install Ollama from https://ollama.ai
-   ollama serve
-   # Pull a model (in another terminal)
-   ollama pull mistral:7b
-   ```
-   
-   **Option B: Using llama.cpp**
    ```bash
    # Download a GGUF model to data/models/
    # Start llama.cpp server
@@ -168,15 +158,7 @@ Logs are written to `logs/service-discovery-rag-YYYY-MM-DD.log` with detailed in
 
 - **Vector Database**: Qdrant
 - **Embeddings**: Sentence Transformers (BGE models)
-- **LLM**: Ollama / llama.cpp (local inference)
+- **LLM**: llama.cpp (local inference)
 - **Reranking**: Cross-encoder models
 - **CLI**: Click + Rich
 - **Parsing**: Prance (OpenAPI validation)
-
-## License
-
-[Add your license here]
-
-## Contributing
-
-[Add contribution guidelines here]
